@@ -37,45 +37,33 @@
         }
         </script>
 
-        <link rel="icon" href="img/favicon.ico">
-        <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
-        <link href="https://fonts.googleapis.com/css?family=Cutive+Mono&display=swap" rel="stylesheet">
+        <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+        <link rel="icon" href="img/favicon.ico" sizes="16x16">
+        <meta name="theme-color" content="#ffffff">
+        <link rel="preload" href="fonts/inter-200.woff2" as="font" type="font/woff2" crossorigin>
         <link rel="stylesheet" href="site.css">
     </head>
     <body>
-    <main class="container">
-      <div class="row justify-content-center text-center photo">
-        <div class="col-6">
-          <a href="https://www.linkedin.com/in/tomasbalint/" aria-label="Tomáš Bálint on LinkedIn">
-            <img class="img-circle" width="200" height="200" src="img/Tomas-Balint.jpg" alt="Portrait of Tomáš Bálint">
-          </a>
-        </div>
-      </div>
-      <div class="row justify-content-center text-center mt-5">
-        <h1 class="col-12 col-md-8 name">Tomáš Bálint</h1>
-      </div>
-      <div class="row justify-content-center text-center mt-5">
-        <p class="col-10 col-md-8 topics">Data Engineer · Former Data Chapter Lead</p>
-      </div>
-      <div class="row justify-content-center text-center mt-3">
-        <p class="col-10 col-md-8 summary">I build the data foundations AI products run on</p>
-      </div>
-      <div class="row justify-content-center text-center mt-3">
-        <p class="col-10 col-md-8 summary">Databricks · Python · GitHub Actions<br>
-          Bratislava/Vienna</p>
-      </div>
-      <div class="row justify-content-center text-center mt-3">
-        <p class="col-10 col-md-6 contact">
-          <a href="mailto:hi@tomasbalint.com">hi@tomasbalint.com</a>
-        </p>
-      </div>
-      <div class="row justify-content-center text-center">
-        <p class="col-10 col-md-6 links">
-          <a href="https://www.linkedin.com/in/tomasbalint/">LinkedIn</a>
-          &middot;
-          <a href="https://github.com/tomasbalint">GitHub</a>
-        </p>
-      </div>
+    <main class="card">
+      <a class="photo" href="https://www.linkedin.com/in/tomasbalint/" aria-label="Tomáš Bálint on LinkedIn">
+        <img width="160" height="160" src="img/Tomas-Balint.jpg" alt="Portrait of Tomáš Bálint">
+      </a>
+
+      <h1 class="name">Tomáš Bálint</h1>
+      <!-- Many lines, one circle: the same motif as the LinkedIn cover -->
+      <div class="flow" aria-hidden="true"></div>
+
+      <p class="role"><span>Data Engineer</span> · <span>Former Data Chapter Lead</span></p>
+      <p class="summary">I build the data foundations AI products run on</p>
+      <p class="meta">Databricks · Python · GitHub Actions<br>
+        Bratislava/Vienna</p>
+
+      <p class="contact"><a href="mailto:hi@tomasbalint.com">hi@tomasbalint.com</a></p>
+      <p class="links">
+        <a href="https://www.linkedin.com/in/tomasbalint/">LinkedIn</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/tomasbalint">GitHub</a>
+      </p>
     </main>
     </body>
 </html>
