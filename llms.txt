@@ -1,0 +1,35 @@
+# Tomáš Bálint
+
+> Tomáš Bálint is a data engineer based in Bratislava/Vienna. He builds the data foundations AI products run on: Databricks pipelines, deployed as code with Declarative Automation Bundles (DABs) and CI/CD through GitHub Actions. He was previously a Data Chapter Lead (technical lead for data analysts and engineers) and, before industry, a researcher building agent-based market simulations.
+
+## Now
+
+- Senior Data Engineer in digital banking, since October 2024.
+- Builds and runs Databricks pipelines over customer activity and transaction data from 10+ million retail customers across 7 Central and Eastern European markets.
+- Moved manually configured jobs to code: pipelines and jobs defined in Declarative Automation Bundles (DABs), with CI and releases through GitHub Actions.
+- Builds the data aggregation layer for a new AI-driven, customer-facing service.
+- Delivers customer analytics for core development teams and non-financial performance metrics for Group Controlling.
+
+## Before
+
+- Data Chapter Lead, 2020–2024: technical lead for data analysts and engineers in Bratislava and Vienna (craft leadership, not line management). Set tools and practices (Python and PySpark on Cloudera Hadoop, dashboards in Plotly and later Power BI), interviewed for around 15 hires and mentored juniors to mid-level, took part in the pilot moving data work onto Databricks, and contributed to privacy, security and compliance documentation for data and AI projects.
+- Data Specialist, 2017–2020: analysed transactional and behavioural data of retail customers in R and Python, and applied machine learning to support digital banking products across CEE markets.
+- Research: a PhD on agent-based simulations of credit markets, and a postdoc at Paris 1 Panthéon-Sorbonne modelling European electricity markets.
+
+## Skills
+
+- Data engineering: Databricks, PySpark, Python, SQL, data pipelines and jobs at scale
+- Engineering practice: CI/CD, GitHub Actions, Declarative Automation Bundles (DABs), code review, team standards
+- Data for AI services, privacy and compliance in data and AI projects
+- Technical leadership, hiring and mentoring
+- Languages: Slovak, Czech, English, German, French
+
+## Contact
+
+- [Email](mailto:hi@tomasbalint.com): hi@tomasbalint.com
+- [LinkedIn](https://www.linkedin.com/in/tomasbalint/): full experience and current role
+- [GitHub](https://github.com/tomasbalint): code
+
+## Website
+
+- [Home page](https://tomasbalint.com/): one-page personal site

@@ -37,3 +37,22 @@ a:hover .img-circle, a.visited .img-circle  {
 filter: none;
 text-decoration: none;
 }
+
+/* Keep the original look after switching to semantic h1/p tags */
+.name, .topics, .summary, .contact, .links {
+  margin-bottom: 0;
+  font-weight: normal;
+}
+
+.summary {
+  font-size: 2.2vh;
+}
+
+.links {
+  font-size: 2.2vh;
+  margin-top: 1vh;
+}
+
+.contact a, .links a {
+  color: inherit;
+}
